@@ -1,0 +1,15 @@
+{
+  "name": "api-key-generator",
+  "version": "1.0.0",
+  "description": "Generate and manage API keys",
+  "main": "src/index.js",
+  "bin": {
+    "generate-api-key": "src/index.js"
+  },
+  "scripts": {
+    "generate": "node src/index.js",
+    "test": "node test/generate.test.js"
+  },
+  "keywords": ["api-key", "generator", "authentication"],
+  "license": "MIT"
+}
